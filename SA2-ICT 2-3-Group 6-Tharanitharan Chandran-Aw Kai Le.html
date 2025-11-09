@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<link rel="shortvut icon" type="image/png" href="https://cdn0.iconfinder.com/data/icons/apple-apps/100/Apple_Stock-512.png">
+</head>
+<title>Changes in Stock Price and the Annual Stock Earnings by Companies over Years</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+<style>
+	body,
+	html {
+		height: 100%;
+		font-family: "Inconsolata", BebasNeue;
+	}
+
+	.bgimg {
+		background-position: center;
+		background-size: cover;
+		background-image: url(https://media.istockphoto.com/illustrations/digital-analytics-data-visualization-financial-schedule-monitor-in-illustration-id1153657433?k=6&m=1153657433&s=612x612&w=0&h=2p7npCFk5o1RA-S-SG-p1C_pQBDL3pCBwfeZxeOao0E=);
+		min-height: 75%;
+	}
+
+	.menu {
+		display: none;
+	}
+
+	table {
+		font-family: "Inconsolata";
+		border-collapse: collapse;
+		width: 100%;
+	}
+
+	td,
+	th {
+		border: 1px solid #dddddd;
+		text-align: left;
+		padding: 8px;
+	}
+
+	tr:nth-child(even) {
+		background-color: #dddddd;
+	}
+
+ 
+    .alnright { text-align: right; }
+
+</style>
+
+<body>
+
+	<!-- Links (sit on top) -->
+	<div class="w3-top">
+		<div class="w3-bar w3-padding w3-black">
+			<div class="w3-col s3">
+				<a href="#" class="w3-button w3-block w3-black">HOME</a>
+			</div>
+
+
+			<div class="w3-dropdown-hover w3-hide-small w3-col s3">
+				<a href="#introduction" class="w3-button w3-block w3-black">INTRODUCTION</a>
+				<div class="w3-dropdown-content w3-bar-block w3-col s3">
+					<a href="#hypothesis" class="w3-block w3-button">HYPOTHESIS</a>
+				</div>
+			</div>
+
+
+			<div class="w3-dropdown-hover w3-hide-small w3-col s3">
+				<a href="#102" class="w3-button w3-block w3-black">DATA</a>
+				<div class="w3-dropdown-content w3-bar-block w3-col s3">
+					<a href="#dataset" class="w3-block w3-button">DATA SET</a>
+					<a href="#analysis" class="w3-block w3-button">DATA ANALYSIS</a>
+				</div>
+			</div>
+
+
+			<div class="w3-dropdown-hover w3-hide-small w3-col s3">
+				<a href="#conclusion" class="w3-button w3-block w3-black">CONCLUSION</a>
+				<div class="w3-dropdown-content w3-bar-block w3-col s3">
+					<a href="#reference" class="w3-block w3-button">REFERENCE</a>
+					<a href="#author" class="w3-block w3-button">AUTHOR</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Header with image -->
+	<header class="bgimg w3-display-container w3-grayscale-min" id="home">
+		<div class="w3-display-bottomleft w3-display-bottomleft w3-padding-large w3-hide-small">
+			<span class="w3-tag"><b>Tharanitharan Chandran | Aw Kai Le</b></span>
+  </div>
+  <div class="w3-display-middle w3-center">
+    <b><h1 class="w3-text-white" style="min-width:5000px;font-size:90px; font-family:Copperplate"><b>STOCK MARKET ANALYSIS</b></h1>
+<p style ="color:white; font-size:40px "><b>Changes in Stock Price and the<br>Annual Stock Earnings by Companies over Years</b></p>
+  </div>
+  <div class="w3-display-bottomright w3-center w3-padding-large">
+    <span class="w3-tag">ICT 2-3 | Group-6</span>
+  </div>
+</header>
+
+<!-- Add a background color and large text to the whole page -->
+<!-- Introduction -->
+<div class="w3-light-grey w3-large"
+<br>
+
+<br>
+<p> <center><h4 style ="color:w3-black"><b><u>What is Stock Market? </u></b></h4> </center> </p>
+
+<div class="w3-content" style="max-width:700px">
+<p>
+Stock market is a public trading center to make purchases and to sell shares. Companies can list and register themselves to be on the stock market for more people to make investment and be part of the ownership of the companies. 
+</p>
+</div>
+
+<div class="w3-container" id="introduction">
+  <div class="w3-content" style="max-width:700px">
+
+    <h5 class="w3-center w3-padding-64"><span class="w3-tag w3-wide"><b>INTRODUCTION</b></span></h5>
+    <p>The following scenario shows how the stock price of three companies increases, which leads to an increase in the annual stock earnings by those companies over 10 years’ time. Reports and analytics from Yahoo Finance for Stock Market data, which is a reliable source was the main source of the data collection. </p>
+    
+    <p>To analyse the stock prices of three different companies and the annual stock earnings by those companies in a span of 10 years, a hypothesis was created to present any evidence which supports or disproves the hypothesis created. The hypothesis is “As years pass, the stock price and the annual stock earnings of three different companies increases”.</p>
+    
+    <div class="w3-panel w3-leftbar w3-light-grey">
+      <p><i>“Only buy something that you’d be perfectly happy to hold if the market shut down for 10 years.”</i></p>
+      <p>- Warren Buffett | Investor, Business Tycoon, Philanthropist |</p>
+    </div>
+    <center>
+    <img src="https://www.stockbasket.com/blog/wp-content/uploads/2019/12/Warren-Buffett-HD-Wallpaper-scaled.jpg" style="width:100%;max-width:500px" class="w3-margin-top">
+    <br>
+    <br>
+    <br>
+    </center>
+  </div>
+</div>
+</div>
+
+<div class="w3-container w3-large" id="hypothesis">
+  <div class="w3-content" style="max-width:700px">
+    <h5 class="w3-center w3-padding-64"><span class="w3-tag w3-wide"><b>HYPOTHESIS</b></span></h5>   
+    <p>
+    As years pass, the stock price of three selected companies increases, which results in an increase in the annual stock earnings of these companies because the awareness on the potential and the advantages of stock market has increased among world population.
+    </p> 
+<table>
+  <tr>
+    <td>Prediction</td>
+    <td>The stock price and the annual stock earnings of companies increases over years. </td>
+  </tr>
+  <tr>
+    <td>Variable 1</td>
+    <td>Years</td>
+  </tr>
+  <tr>
+    <td>Variable 2</td>
+    <td>Stock Price</td>
+  </tr>
+  <tr>
+    <td>Variable 3</td>
+    <td>Annual Stock Earnings</td>
+  </tr>
+  <tr>
+    <td>Variable 4</td>
+    <td>Companies</td>
+  </tr>
+  <tr>
+    <td>Reason</td>
+    <td>People are getting more aware of stock market's potential and benefits.</td>
+  </tr>
+</table>
+<center>Table 1: Hypothesis Table</center>
+<br>
+    <br>
+</div>
+
+<div class="w3-light-grey w3-large"
+<br>
+<div class="w3-container" id="dataset" style="w3-padding-large">
+  <div class="w3-content" style="max-width:700px">
+    <h5 class="w3-center w3-padding-64"><span class="w3-tag w3-wide"><b>DATA SET</b></span></h5>
+    <h4 class="w3-wide w3-center"><b><u>Data Gathering Technique</u><b></h4>
+
+    <p>The data used in this analysis is secondary data. Secondary data is defined as the data that is collected by someone other than the user. The main sources of the data are the research and reports from several organization. To reduce the chance of getting invalid data, observed and monitored website are used. The data gathering technique is mentioned below.</p>
+    <p><b>1) Reporting:</b></p>
+    <p>Data which refers to stock price are collected from Yahoo Finance. It is a website that consists of data and research for the users. The user can analyse and understand the data easily through tables and charts. </p>
+    <p><b>2) Researching:</b></p>
+    <p>Data which related to the factors that influenced stock market price of companies over the years were searched online through several websites.</p>
+    <br>
+    <h4 class="w3-wide w3-center"><b><u>Raw Data</u><b></h4>
+    <p>The data which was obtained through the sources is quantitative data. Quantitative data is a data that is countable in units and can be used for mathematical calculation.</p>
+<img src="https://i.imgur.com/0I1rreL.png"
+style="width:100%;max-width:1000px" class="w3-margin-top">
+<center>Figure 1: Raw Data from Yahoo Finance (Table)</center>
+<br>
+   <h4 class="w3-wide w3-center"><b><u>Quantitative Data</u><b></h4>
+
+    <p>The data obtained contains quantitative data, which is numeric with 2 decimal places such as value of stock price and the annual stock earnings by companies. This type of data is also known as continuous data. The continuous values are used to reflect the stock price and the annual stock earnings by companies. </p>
+<br>
+<center> 
+  <table>
+<thead>
+  <tr>
+    <div style="table bgcolor=#00ff00">
+    <th><center>Companies</center></th>
+    <th colspan="2"><center>Apple   Inc.</center></th>
+    <th colspan="2"><center>Pfizer   Inc.</center></th>
+    <th colspan="2"><center>Netflix Inc.</center></th>
+    </div>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><center>Year</td>
+    <td><center>Stock   Price ($)</center></td>
+    <td><center>Stock   Earnings (10^9$)</center></td>
+    <td><center>Stock   Price ($)</center></td>
+    <td><center>Stock   Earnings (10^9$)</center></td>
+    <td><center>Stock   Price ($)</center></td>
+    <td><center>Stock   Earnings (10^9$)</center></td>
+  </tr>
+  <tr>
+    <td class='alnright'>2009</td>
+    <td class='alnright'>4.31</td>
+    <td class='alnright'>51.39</td>
+    <td class='alnright'>15.90</td>
+    <td class='alnright'>19.65</td>
+    <td class='alnright'>30.16</td>
+    <td class='alnright'>7.30</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2010</td>
+    <td class='alnright'>7.71</td>
+    <td class='alnright'>97.05</td>
+    <td class='alnright'>18.02</td>
+    <td class='alnright'>21.96</td>
+    <td class='alnright'>14.04</td>
+    <td class='alnright'>8.34</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2011</td>
+    <td class='alnright'>11.13</td>
+    <td class='alnright'>115.05</td>
+    <td class='alnright'>14.76</td>
+    <td class='alnright'>15.96</td>
+    <td class='alnright'>21.53</td>
+    <td class='alnright'>20.07</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2012</td>
+    <td class='alnright'>17.64</td>
+    <td class='alnright'>193.98</td>
+    <td class='alnright'>26.01</td>
+    <td class='alnright'>19.33</td>
+    <td class='alnright'>53.09</td>
+    <td class='alnright'>45.20</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2013</td>
+    <td class='alnright'>14.77</td>
+    <td class='alnright'>126.05</td>
+    <td class='alnright'>28.93</td>
+    <td class='alnright'>23.41</td>
+    <td class='alnright'>71.20</td>
+    <td class='alnright'>41.03</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2014</td>
+    <td class='alnright'>20.55</td>
+    <td class='alnright'>109.02</td>
+    <td class='alnright'>15.77</td>
+    <td class='alnright'>9.11</td>
+    <td class='alnright'>102.27</td>
+    <td class='alnright'>41.75</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2015</td>
+    <td class='alnright'>27.52</td>
+    <td class='alnright'>119.86</td>
+    <td class='alnright'>31.38</td>
+    <td class='alnright'>19.99</td>
+    <td class='alnright'>136.56</td>
+    <td class='alnright'>53.27</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2016</td>
+    <td class='alnright'>24.20</td>
+    <td class='alnright'>78.11</td>
+    <td class='alnright'>31.57</td>
+    <td class='alnright'>21.76</td>
+    <td class='alnright'>265.17</td>
+    <td class='alnright'>71.48</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2017</td>
+    <td class='alnright'>35.03</td>
+    <td class='alnright'>79.52</td>
+    <td class='alnright'>35.64</td>
+    <td class='alnright'>15.45</td>
+    <td class='alnright'>319.48</td>
+    <td class='alnright'>44.04</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2018</td>
+    <td class='alnright'>45.54</td>
+    <td class='alnright'>129.63</td>
+    <td class='alnright'>38.33</td>
+    <td class='alnright'>19.11</td>
+    <td class='alnright'>320.61</td>
+    <td class='alnright'>76.92</td>
+  </tr>
+</tbody>
+</table>
+ Table 2: Quantitative Data (Continuous Data) </center>
+<br>
+<br>
+ </div>
+</div>
+</div>
+
+<!-- Data Container -->
+<div class="w3-container w3-large" id="analysis">
+  <br>
+  <div class="w3-content" style="max-width:800px">
+ 
+    <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide"><b>DATA ANALYSIS<b></span></h5>
+  <br>
+    <div class="w3-row-padding w3-center w3-card w3-padding w3-black">
+      <a href="javascript:void(0)" onclick="openMenu(event, 'ANALYSIS 1');" id="myLink">
+        <div class="w3-col s6 tablink">Analysis 1</div>
+      </a>
+      <a href="javascript:void(0)" onclick="openMenu(event, 'ANALYSIS 2');">
+        <div class="w3-col s6 tablink">Analysis 2</div>
+      <a href="javascript:void(0)" onclick="openMenu(event, 'ANALYSIS 3');" id="myLink">
+        <div class="w3-col s6 tablink">Analysis 3</div>
+      </a>
+      </a>
+    </div>
+
+ <br>
+<div id="ANALYSIS 1" class="w3-container menu w3-padding-48 w3-card">
+ <center> 
+<table style="undefined;table-layout: fixed; width: 500px">
+<colgroup>
+<col style="width: 72px">
+<col style="width: 106px">
+<col style="width: 100px">
+<col style="width: 94px">
+</colgroup>
+<thead>
+  <tr>
+    <th rowspan="2"><center>Year</center></th>
+    <th colspan="3"><center>Stock Price of Companies ($)</center></th>
+  </tr>
+  <tr>
+    <td><center>Apple Inc.</center></td>
+    <td><center>Pfizer Inc.</center></td>
+    <td><center>Netflix Inc.</center></td>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class='alnright'>2009</td>
+    <td class='alnright'>4.31</td>
+    <td class='alnright'>15.90</td>
+    <td class='alnright'>30.16</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2010</td>
+    <td class='alnright'>7.71</td>
+    <td class='alnright'>18.02</td>
+    <td class='alnright'>14.04</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2011</td>
+    <td class='alnright'>11.13</td>
+    <td class='alnright'>14.76</td>
+    <td class='alnright'>21.53</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2012</td>
+    <td class='alnright'>17.64</td>
+    <td class='alnright'>26.01</td>
+    <td class='alnright'>53.09</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2013</td>
+    <td class='alnright'>14.77</td>
+    <td class='alnright'>28.93</td>
+    <td class='alnright'>71.20</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2014</td>
+    <td class='alnright'>20.55</td>
+    <td class='alnright'>15.77</td>
+    <td class='alnright'>102.27</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2015</td>
+    <td class='alnright'>27.52</td>
+    <td class='alnright'>31.38</td>
+    <td class='alnright'>136.56</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2016</td>
+    <td class='alnright'>24.20</td>
+    <td class='alnright'>31.57</td>
+    <td class='alnright'>265.17</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2017</td>
+    <td class='alnright'>35.03</td>
+    <td class='alnright'>35.64</td>
+    <td class='alnright'>319.48</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2018</td>
+    <td class='alnright'>45.54</td>
+    <td class='alnright'>38.33</td>
+    <td class='alnright'>320.61</td>
+  </tr>
+</tbody>
+</table>
+Table 3: Stock Price of Companies over Years
+</center>
+<br>
+    <center>
+      <div class="infogram-embed" data-id="d33e3de4-d532-4328-b802-9941695bfde9" data-type="interactive" data-title="Figure 3: Stock Market Price of Companies over Years"></div><script>!function(e,i,n,s){var t="InfogramEmbeds",d=e.getElementsByTagName("script")[0];if(window[t]&&window[t].initialized)window[t].process&&window[t].process();else if(!e.getElementById(n)){var o=e.createElement("script");o.async=1,o.id=n,o.src="https://e.infogram.com/js/dist/embed-loader-min.js",d.parentNode.insertBefore(o,d)}}(document,0,"infogram-async");</script><div style="padding:8px 0;font-family:Arial!important;font-size:13px!important;line-height:15px!important;text-align:center;border-top:1px solid #dadada;margin:0 30px"><a href="https://infogram.com/d33e3de4-d532-4328-b802-9941695bfde9" style="color:#989898!important;text-decoration:none!important;" target="_blank">Figure 2: Stock Market Price of Companies over Years</a><br><a href="https://infogram.com" style="color:#989898!important;text-decoration:none!important;" target="_blank" rel="nofollow">Infogram</a></div>
+    </center>
+
+<h4 class="w3-wide w3-center"><b><u>Introduction | Graph Type</u><b></h4>
+<p>
+This chart shows the Stock Market Price of Companies over Years. This is a Line Chart. A Line chart is commonly used to display changes over time as a series of data points connected by straight line segments on two axes. In this case, the changes in the stock market price of companies are measured over a period of 10 years. The y-axis represents the stock market price, and the x-axis represents a period of 10 years. By using a line chart, we can clearly see the changes in the stock market price of every company individually by using different colour codes. In this case, we can see a significant increase in the stock market price of all three companies.
+</p>  
+<br>
+<h4 class="w3-wide w3-center"><b><u>Main Findings</u><b></h4>
+<p>
+From the graph analysis, we can see a significant increase in the stock market price of all three companies. However, Netflix Inc. shows the greatest increase among these three companies, where its highest stock market price is in 2018, which is $320.61. To be more precise, Netflix Inc.'s share price in 2018 is approximately 10% greater than in 2009. It grows from $30.16 to $320.16 in 10 years. For example, a investor who bought a 1000 units of share which is worth $30160 in 2009, the total amount of shares that the investor hold with be 10 times greater in 2018, which is approximately $320 160. Hence, the investor has earned $290 000 from the investment in Netflix Inc. The obvious reason that Netflix grows drastically within this 10 years is due to the rise in technology. The rise of technology increases and boosts the number of users of Internet. Therefore, there will be more users that are willing to subscribe to an online app for watching drama, movies and even TV shows as they will be able to watch on their tablets, phone and PC, anywhere and anytime. Moreover, a research shows that the Netflix Inc. has 12.27m subscribers in 2009, and 139.3m subscribers in 2018. More people are then aware of the potential of buying Netflix Inc. shares in stock market. Therefore, Netflix takes a lead in rising in share prices among these three companies. 
+</p>
+<br>
+<h4 class="w3-wide w3-center"><b><u>Other Findings</u><b></h4>
+<p>
+Other than that, the other two companies, which are Apple.Inc and Pfizer.Inc also have the highest stock market price on the year 2018, which are $45.54 and $38.33 respectively. This proves that there are more people who are aware of stock market and therefore become one of the stockholders of the company. With the combination of the effort of company and the investors' trust, the companies will receive more investment money that is entrusted by stockholders as there are more people who purchase their shares and make a growth in share price. 
+</p>
+<br>
+<h4 class="w3-wide w3-center"><b><u>Source of Data | Conclusion</u><b></h4>
+<p>
+The data was collected from Yahoo Finance (https://finance.yahoo.com/), Statista (https://www.statista.com/), INSIDER (https://www.businessinsider.com/)  and the graph was created using Infogram (http://infogram.com). To conclude, all three companies have gone through a significant increase in their stock market price over a span of 10 years' time, and Netflix.Inc has shown the highest increase in its stock price compared to the other two companies. 
+</p>
+</div>
+
+
+<div id="ANALYSIS 2" class="w3-container menu w3-padding-48 w3-card">
+<center>
+<table style="undefined;table-layout: fixed; width: 500px">
+<colgroup>
+<col style="width: 54px">
+<col style="width: 95px">
+<col style="width: 86px">
+<col style="width: 95px">
+</colgroup>
+<thead>
+  <tr>
+    <th rowspan="2"><center>Year</center></th>
+    <th colspan="3"><center>Stock   Earnings of Companies (10^9$)</center></th>
+  </tr>
+  <tr>
+    <td><center>Apple Inc.</center></td>
+    <td><center>Pfizer Inc.</center></td>
+    <td><center>Netflix Inc.</center></td>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class='alnright'>2009</td>
+    <td class='alnright'>4.31</td>
+    <td class='alnright'>15.90</td>
+    <td class='alnright'>30.16</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2010</td>
+    <td class='alnright'>7.71</td>
+    <td class='alnright'>18.02</td>
+    <td class='alnright'>14.04</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2011</td>
+    <td class='alnright'>11.13</td>
+    <td class='alnright'>14.76</td>
+    <td class='alnright'>21.53</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2012</td>
+    <td class='alnright'>17.64</td>
+    <td class='alnright'>26.01</td>
+    <td class='alnright'>53.09</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2013</td>
+    <td class='alnright'>14.77</td>
+    <td class='alnright'>28.93</td>
+    <td class='alnright'>71.20</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2014</td>
+    <td class='alnright'>20.55</td>
+    <td class='alnright'>15.77</td>
+    <td class='alnright'>102.27</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2015</td>
+    <td class='alnright'>27.52</td>
+    <td class='alnright'>31.38</td>
+    <td class='alnright'>136.56</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2016</td>
+    <td class='alnright'>24.20</td>
+    <td class='alnright'>31.57</td>
+    <td class='alnright'>265.17</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2017</td>
+    <td class='alnright'>35.03</td>
+    <td class='alnright'>35.64</td>
+    <td class='alnright'>319.48</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2018</td>
+    <td class='alnright'>45.54</td>
+    <td class='alnright'>38.33</td>
+    <td class='alnright'>320.61</td>
+  </tr>
+</tbody>
+</table>
+Table 4: Annual Stock Earnings by Companies
+</center>
+<br>
+<div class="infogram-embed" data-id="88c4b421-e028-45b0-bee1-5820d9f5c70b" data-type="interactive" data-title="Figure 2: Annual Stock Earnings by Companies"></div><script>!function(e,i,n,s){var t="InfogramEmbeds",d=e.getElementsByTagName("script")[0];if(window[t]&&window[t].initialized)window[t].process&&window[t].process();else if(!e.getElementById(n)){var o=e.createElement("script");o.async=1,o.id=n,o.src="https://e.infogram.com/js/dist/embed-loader-min.js",d.parentNode.insertBefore(o,d)}}(document,0,"infogram-async");</script><div style="padding:8px 0;font-family:Arial!important;font-size:13px!important;line-height:15px!important;text-align:center;border-top:1px solid #dadada;margin:0 30px"><a href="https://infogram.com/88c4b421-e028-45b0-bee1-5820d9f5c70b" style="color:#989898!important;text-decoration:none!important;" target="_blank">Figure 3: Annual Stock Earnings by Companies</a><br><a href="https://infogram.com" style="color:#989898!important;text-decoration:none!important;" target="_blank" rel="nofollow">Infogram</a></div>
+
+<h4 class="w3-wide w3-center"><b><u>Introduction | Graph Type</u><b></h4>
+<p>
+This chart shows the annual stock earnings by companies over years. This is a bar chart. Bar chart is commonly used to compare sets of data among different groups to make it easier for users to glance through. This type of graph represents categories at x-axis while it can present values on y-axis to show relationships between both variables. However, in this case, the type of bar chart used here is grouped bar chart. The y-axis represents the annual stock earnings by companies. The x-axis represemt years, and the companies act as categories which are represented by different colours of bars that held on the x-axis. Hence, 3 variables are used in this grouped bar chart. The purpose of this chart is to show the comparison of annual stock earnings by companies over 10 years.
+</p>
+<br>
+<h4 class="w3-wide w3-center"><b><u>Main Findings</u><b></h4>
+<p>
+From the graph analysis, we can state that Apple Inc. has earned the most annual share values among the comparison between companies over years. The total amount of share values by Apple Inc. over 10 years is worth $109 966 000 000. Surprisingly, Apple Inc. reached the highest record of the annual stock earning, $19 398 000 000 in 2012. Research states that Apple Inc. has decided to pay dividend to shareholders and stock buyback in 2012. Dividend is a sum of money that is paid by companies that is giving back to shareholders out of its profits earned, this is based on company’s decision if they want to invest the money back into companies or giving dividend to shareholders. Hence, it is a pleasure to receive dividend. This increases the value of the share of Apple Inc. because there are many investors who are already looking forward on this company and stockholders will begin receiving the dividend in the fourth quarter of financial report in July. After announcing it, many investors purchased Apple Inc's stocks and become one of the stockholder. Furthermore, Apple Inc. itself shows the greatest potential of companies to invest in. Hence, Apple Inc. shows greatest increase in their annual stock earning among these three companies.
+</p>
+<br>
+<h4 class="w3-wide w3-center"><b><u>Other Findings</u><b></h4>
+<p>
+Other than that, Pfizer Inc. shows the lowest annual stock earnings among these three companies. The average amount of stock earning by Pfizer Inc. is worth $18 573 000 000 per year. The reason that this company has the lowest annual stock earning among these three companies is that most people believe that technology is the future. Hence, Pfizer Inc. has the least potential and expectation to grow compared to technologies sector and entertainment sector.
+</p>
+<br>
+<h4 class="w3-wide w3-center"><b><u>Source of Data | Conclusion</u><b></h4>
+<p>The data was collected from Yahoo Finance (https://finance.yahoo.com/), the graph was created using Infogram (http://infogram.com) and research of Apple Inc. stock price changes in 2012 was abstracted from CNN Money (https://money.cnn.com/).
+In conclusion, all companies have shown a moderate positive increase in its annual stock earnings, where it has increases significantly from the year 2009 to the year 2018. This proves that there are more investors who look forward to stock market and majority investors have shown higher interest in entertainment sector and in technology sector.
+</p>
+</div>
+
+<div id="ANALYSIS 3" class="w3-container menu w3-padding-48 w3-card">
+<center>
+<table style="undefined;table-layout: fixed; width: 500px">
+<colgroup>
+<col style="width: 86px">
+<col style="width: 124px">
+<col style="width: 190px">
+</colgroup>
+<thead>
+  <tr>
+    <th><center>Company</center></th>
+    <th colspan="2"><center>Netflix Inc.</center></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><center>Year</center></td>
+    <td><center>Stock Price ($)</center></td>
+    <td><center>Stock Earnings (10^9$)</center></td>
+  </tr>
+  <tr>
+    <td class='alnright'>2009</td>
+    <td class='alnright'>30.16</td>
+    <td class='alnright'>7.3</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2010</td>
+    <td class='alnright'>14.04</td>
+    <td class='alnright'>8.34</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2011</td>
+    <td class='alnright'>21.53</td>
+    <td class='alnright'>20.07</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2012</td>
+    <td class='alnright'>53.09</td>
+    <td class='alnright'>45.2</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2013</td>
+    <td class='alnright'>71.2</td>
+    <td class='alnright'>41.03</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2014</td>
+    <td class='alnright'>102.27</td>
+    <td class='alnright'>41.75</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2015</td>
+    <td class='alnright'>136.56</td>
+    <td class='alnright'>53.27</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2016</td>
+    <td class='alnright'>265.17</td>
+    <td class='alnright'>71.48</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2017</td>
+    <td class='alnright'>319.48</td>
+    <td class='alnright'>44.04</td>
+  </tr>
+  <tr>
+    <td class='alnright'>2018</td>
+    <td class='alnright'>320.61</td>
+    <td class='alnright'>76.92</td>
+  </tr>
+</tbody>
+</table>
+Table 5: Netflix Inc.'s Stock Price and Annual Stock Earnings
+</center>
+  <br>
+ <div class="infogram-embed" data-id="1ae32658-f876-472a-a42f-1f575f328544" data-type="interactive" data-title="Figure 5: Netflix&amp;#39;s Stock Price and Annual Stock Earnings"></div><script>!function(e,i,n,s){var t="InfogramEmbeds",d=e.getElementsByTagName("script")[0];if(window[t]&&window[t].initialized)window[t].process&&window[t].process();else if(!e.getElementById(n)){var o=e.createElement("script");o.async=1,o.id=n,o.src="https://e.infogram.com/js/dist/embed-loader-min.js",d.parentNode.insertBefore(o,d)}}(document,0,"infogram-async");</script><div style="padding:8px 0;font-family:Arial!important;font-size:13px!important;line-height:15px!important;text-align:center;border-top:1px solid #dadada;margin:0 30px"><a href="https://infogram.com/1ae32658-f876-472a-a42f-1f575f328544" style="color:#989898!important;text-decoration:none!important;" target="_blank">Figure 4: Netflix's Stock Price and Annual Stock Earnings</a><br><a href="https://infogram.com" style="color:#989898!important;text-decoration:none!important;" target="_blank" rel="nofollow">Infogram</a></div>
+  <h4 class="w3-wide w3-center"><b><u>Introduction | Graph Type</u><b></h4>
+<p>
+ This chart shows the annual stock earnings by Netflix Inc. This is a combo chart, which consist of a bar chart and a line chart. Bar chart is commonly used to compare sets of data among different groups that is easy for users to glance through while a line chart is commonly used to display changes over time as a series of data points connected by straight line segments on two axes. This type of graph represents categories at x-axis while it can represent values on y-axis and z-axis to show relationships between variables. The x-axis represents years. The y-axis represents the annual stock earnings by Netflix Inc. while the z-axis represents the stock price. The bar chart shows the annual stock earnings by Netflix Inc. while the line chart shows the stock price of Netflix Inc. over from 2009 to 2018. Hence, 3 variables are used in this combo chart. The purpose of this chart is to show the effect of stock price of Netflix Inc. on its annual stock earnings over a span of 10 years, as Netflix Inc. has the highest rate of increase in stock price among these three commpanies.
+</p> 
+<br>
+<h4 class="w3-wide w3-center"><b><u>Main Findings</u><b></h4>
+<p>
+ From the graph analysis, we can state that Netflix Inc. has the highest stock price on the year 2018, which is $76.92 while the lowest stock price in the year 2009, which is $7.30. Correspondingly, the highest annual stock earning of Netflix Inc. was on the year 2018, which is 320 610 000 000. However, the lowest annual stock earning was it in 2010, which is 14 040 000 000. Based on research, a $1 million bet on Netflix’s stock placed on Jan 1, 2010, would be worth close to $43 million today. The 4.181% return, beats all current members of the S&P 500, which Netflix joined in December 2010, replacing The New York Times. The index as a whole is up 189% over the past 10 years. Far from its mid-cap days of the late aughts, Netflix now has a market cap of close to $148 billion, making it one of the 40 most valuable U.S. companies. This is mainly due to its increase in subscribers over the last decade which crossed 139.3 million subscribers in the year 2018. Moreover, the ballooning roster of cash-rich competitors, ranging from Apple to Disney, is forcing Netflix to spend more on movies and TV shows to keep customers from canceling their membership. This proves that Netflix Inc. is arguably one of the top companies with the highest rate of increase in stock price and also in the annual stock earnings.
+</p>
+<br>
+<h4 class="w3-wide w3-center"><b><u>Other Findings</u><b></h4>
+<p>
+ Other than that, the stock price of Nertflix Inc. showed a drastic decrease in the year 2017, where the price went down from $71.48 to $44.04 in just a year time. This is mainly due to the sudden increase in the competitors for Netflix Inc. in the online movie streaming industry. But nevertheless, Netflix Inc. managed to cope up and took a leap in stock price the next year itself, which is in 2018 with a stock price of $76.92.
+</p>
+<br>
+<h4 class="w3-wide w3-center"><b><u>Source of Data | Conclusion</u><b></h4>
+<p>
+  The data was collected from Yahoo Finance (https://finance.yahoo.com/), the graph was created using Infogram (http://infogram.com) and research of Netfilx Inc. stock price changes was abstracted from CNBC (https://www.cnbc.com/2019/12/23/netflix-was-the-top-stock-of-the-decade-delivering-over-4000percent-return.html).
+Above all, Netflix Inc. have a significant increase in its stock price and profit of annual stocks. This proves that more investors are aware of the potential of Netflix Inc. stocks and prefer to buy for stocks to benefit themselves.
+</div>
+  </div>
+  </div>
+  <br>
+<!-- Conclusion Container -->
+<div class="w3-light-grey w3-large"
+<div class="w3-container" id="conclusion" style="padding-bottom:32px;">
+  <br>
+  <div class="w3-content" style="max-width:700px">
+    <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide"><b>CONCLUSION<b></span></h5>
+    <br>
+    <center> <img src="https://i.imgur.com/yeaNGlm.png" class="w3-center w3-image" style="width:80%"> </center>
+    <br>
+    <p style="font-size:19px; color:#000000; font-weight:bold;">
+  In conclusion, the stock price will effect the annual stock earnings of companies. However, 
+  <span style="color: #00008B">the hypothesis was only partially accepted because in some of the years, the stock price was inversely proportional to the annual stock earnings of the companies.</span>
+      This happenned due to the fact that more stocks have been sold when the price reduce which leads to an increase in the annual stock earnings. On the other hand, when the stock price increases, the companies earns higher profit from selling the stocks which leads to an increase in the annual stock earnings as well. According to the Pew Research Center (PRC), participation in the stock market varies considerably across demographic groups. But even among those with annual family incomes of less than $35,000, about one-in-five have assets in the stock market. The shares increase as income rises, and among those with incomes above $100,000, 88% own stocks – either directly or indirectly. The data analysis can be improved by searching and collecting data from multiple official websites such as New Year Stock Exchange (NYSE) and NASDAQ, which  can be used to compare data and to provide a stronger analysis.
+      <br>
+
+      </p>
+  </div>
+</div>
+</div>
+
+<div class="w3-container w3-large" id="reference" style="padding-bottom:32px;">
+  <br>
+  <div class="w3-content" style="max-width:700px">
+    <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide"><b>REFERENCE<b></span></h5>
+<br>
+<table>
+  <tr>
+  </tr>
+  <tr>
+    <td>Bahirat T. (2020). How to use data science for stock market analysis- weekly guide. Retrieved from https://www.mygreatlearning.com/blog/use-data-science-for-stock-market-analysis-weekly-guide/.</td>
+  </tr>
+  <tr>
+    <td>Dhanani D. (2019). Warren Buffet’s investing philosophy. Retrieved from https://www.stockbasket.com/blog/warren-buffetts-investing-philosophy/</td>
+  </tr>
+  <tr>
+    <td>Dunn J. (2017). Here’s how hug Netflix has gotten in the past decade. Retrieved from https://www.businessinsider.com/netflix-subscribers-chart-2017-1.</td>
+  </tr>
+  <tr>
+    <td>finance.yahoo.com. Yahoo! Finance. (n.d.). Retrieved from https://finance.yahoo.com/</td>
+  </tr>
+  <tr>
+    <td>Imgur.com. Imgur. (n.d.). Retrieved from https://imgur.com/</td>
+  </tr>
+  <tr>
+    <td>Infogram.com. Infogram. (n.d.). Retrieved from https://infogram.com/</td>
+  </tr>
+   <tr>
+    <td>Levy A. (2019). Netflix was the best-performing stock of the decade, delivering a more than 4000% return. Retrieved from https://www.cnbc.com/.</td>
+  </tr>
+  <tr>
+    <td>Parker K. & Fry R. (2020). More than half of U.S. households have some investment in the stock market. Retrieved from https://www.pewresearch.org/fact-tank/2020/03/25/more-than-half-of-u-s-households-have-some-investment-in-the-stock-market/</td>
+  </tr>
+   <tr>
+    <td>Richter F. (2020). Netflix’s international expansion. Retrieved from https://www.statista.com/chart/10311/netflix-subscriptions-usa-international/</td>
+  </tr>
+  <tr>
+    <td>Town P. (2021). 50 Warren Buffett quotes on investing, life & success. Retrieved from https://www.ruleoneinvesting.com/blog/how-to-invest/warren-buffett-quotes-on-investing-success/</td>
+  </tr>
+   <tr>
+    <td>W3schools.com. w3.CSS Templates. (n.d.). Retrieved from https://www.w3schools.com/
+</td>
+  </tr>
+</table>
+</div>
+</div>
+<br>
+<br>
+
+<div class="w3-light-grey w3-large"
+<div class="w3-container w3-large" id="author" style="padding-bottom:32px;">
+  <br>
+  <div class="w3-content" style="max-width:750px">
+    <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide"><b>AUTHOR<b></span></h5>
+    <p class="w3-center"><font color="black">This is a web report for Data Science Assessment by <b>Group-6</b> from class <b>ICT 2-3.</b></p>
+ </div>
+
+
+<div class="w3-container w3-content w3-padding-64" style="max-width:800px">
+  <div class="w3-row-padding" style="margin:0 -16px">
+    <div class="w3-center w3-half w3-text-black">
+       <img src="https://i.imgur.com/2GAIe9l.jpg" alt="author1" class="w3-center w3-circle" style="width:150px">
+       <h4><b>THARANITHARAN A/L CHANDRAN</b></h4>
+       <h6 class="w3-opacity"><i>Data Scientist</i></h6>
+       <h6>32202652</h6>
+       <h6>tharani07tharan01@gmail.com</h6>
+    </div>
+    
+    <div class="w3-center w3-half w3-text-dark-grey">
+       <img src="https://i.imgur.com/aqEIGOE.jpg" alt="author2" class="w3-circle" style="width:150px">
+       <h4><b>AW KAI LE</b></h4>
+       <h6 class="w3-opacity"><i>Data Scientist</i></h6>
+       <h6>32202490</h6>
+       <h6>awkaile9902@gmail.com</h6>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+<footer class="w3-container w3-padding-64 w3-center w3-black">
+  <a href="#" class="w3-button w3-light-grey w3-padding-large w3-margin-bottom"><i class="fa fa-arrow-up w3-margin-center"></i>To the top</a>
+</footer>
+
+
+<script>
+// Tabbed Menu
+function openMenu(evt, menuName) {
+  var i, x, tablinks;
+  x = document.getElementsByClassName("menu");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < x.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" w3-dark-grey", "");
+  }
+  document.getElementById(menuName).style.display = "block";
+  evt.currentTarget.firstElementChild.className += " w3-dark-grey";
+}
+document.getElementById("myLink").click();
+</script>
+  
+</body>
+</html>
